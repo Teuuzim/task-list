@@ -28,18 +28,18 @@
       <ion-label>Vencimento {{ item.data | date:'dd/ MM/ yyyy' }}</ion-label>
     </ion-card-content>
     <ion-row>
-      <ion-item [routerLink]="['/tarefa-atualiza', item.id]" routerDirection="forward">
+      <ion-item button [routerLink]="['/tarefa-atualiza', item.id]" routerDirection="forward">
         <ion-icon color="primary" name="create"></ion-icon>
         <p>Editar</p>
       </ion-item>
-      <ion-item (click)="deletar(item.id)">
+      <ion-item button (click)="deletar(item.id)">
         <ion-icon color="danger" name="trash"></ion-icon>
         <p>Cancelar</p>
       </ion-item>
     </ion-row>
   </ion-card>
   <ion-fab vertical="bottom" horizontal="end" slot="fixed">
-    <ion-fab-button color="success" [routerLink]="['/tarefa-nova']" routerDirection="forward">
+    <ion-fab-button color="success" [routerLink]="['/tarefa-nova']" routerDirection="forward" aria-label="Nova tarefa">
       <ion-icon name="add"></ion-icon>
     </ion-fab-button>
   </ion-fab>
